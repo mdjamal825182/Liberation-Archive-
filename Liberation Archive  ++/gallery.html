@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Photograph gallery of the Bangladesh Liberation War">
+    <meta name="keywords" content="Liberation War Photos, Bangladesh History Gallery">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery | Liberation War Archive</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Navbar -->
+    <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> 
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> 
+                    </svg>
+                </div>
+                <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="documents.html">Documents</a></li>
+                    <li><a href="interviews.html">Interviews</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <a class="btn btn-ghost text-xl">Liberation Archive</a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="documents.html">Documents</a></li>
+                <li><a href="interviews.html">Interviews</a></li>
+                <li><a href="gallery.html" class="font-bold">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- Page Header -->
+    <section class="bg-white py-10">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-2">Photograph Gallery</h2>
+            <p class="text-gray-600">
+                A curated collection of photographs capturing key moments, places, and people of the Liberation War.
+            </p>
+        </div>
+    </section>
+    <!-- Gallery Grid -->
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- Image Card 1 -->
+            <div class="bg-white rounded shadow overflow-hidden">
+                <img src="asset/Photograph Gallery.jpg"
+                     alt="Liberation War Moment"
+                     class="cursor-pointer hover:opacity-90"
+                     onclick="openModal(this.src)">
+                <div class="p-4 flex justify-between items-center">
+                    <p class="text-sm text-gray-600">War Moment – 1971</p>
+                    <a href="asset/Photograph Gallery.jpg" download
+                       class="text-green-700 font-semibold hover:underline">
+                        Download
+                    </a>
+                </div>
+            </div>
+            <!-- Image Card 2 -->
+            <div class="bg-white rounded shadow overflow-hidden">
+                <img src="asset/Freedom Fighters.jpg"
+                     alt="Freedom Fighters"
+                     class="cursor-pointer hover:opacity-90"
+                     onclick="openModal(this.src)">
+                <div class="p-4 flex justify-between items-center">
+                    <p class="text-sm text-gray-600">Freedom Fighters</p>
+                    <a href="asset/Freedom Fighters.jpg" download
+                       class="text-green-700 font-semibold hover:underline">
+                        Download
+                    </a>
+                </div>
+            </div>
+            <!-- Image Card 3 -->
+            <div class="bg-white rounded shadow overflow-hidden">
+                <img src="asset/Historic Location.jpg"
+                     alt="Historic Location"
+                     class="cursor-pointer hover:opacity-90"
+                     onclick="openModal(this.src)">
+                <div class="p-4 flex justify-between items-center">
+                    <p class="text-sm text-gray-600">Historic Location</p>
+                    <a href="asset/Historic Location.jpg" download
+                       class="text-green-700 font-semibold hover:underline">
+                        Download
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--  -->
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- Image Card 1 -->
+            <div class="bg-white rounded shadow overflow-hidden">
+                <img src="asset/Photograph Gallery.jpg"
+                     alt="Liberation War Moment"
+                     class="cursor-pointer hover:opacity-90"
+                     onclick="openModal(this.src)">
+                <div class="p-4 flex justify-between items-center">
+                    <p class="text-sm text-gray-600">War Moment – 1971</p>
+                    <a href="asset/Photograph Gallery.jpg" download
+                       class="text-green-700 font-semibold hover:underline">
+                        Download
+                    </a>
+                </div>
+            </div>
+            <!-- Image Card 2 -->
+            <div class="bg-white rounded shadow overflow-hidden">
+                <img src="asset/Freedom Fighters.jpg"
+                     alt="Freedom Fighters"
+                     class="cursor-pointer hover:opacity-90"
+                     onclick="openModal(this.src)">
+                <div class="p-4 flex justify-between items-center">
+                    <p class="text-sm text-gray-600">Freedom Fighters</p>
+                    <a href="asset/Freedom Fighters.jpg" download
+                       class="text-green-700 font-semibold hover:underline">
+                        Download
+                    </a>
+                </div>
+            </div>
+            <!-- Image Card 3 -->
+            <div class="bg-white rounded shadow overflow-hidden">
+                <img src="asset/Historic Location.jpg"
+                     alt="Historic Location"
+                     class="cursor-pointer hover:opacity-90"
+                     onclick="openModal(this.src)">
+                <div class="p-4 flex justify-between items-center">
+                    <p class="text-sm text-gray-600">Historic Location</p>
+                    <a href="asset/Historic Location.jpg" download
+                       class="text-green-700 font-semibold hover:underline">
+                        Download
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Zoom Modal -->
+    <div id="imageModal"
+         class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50">
+        <div class="relative max-w-4xl mx-auto px-4">
+           <button onclick="closeModal()"
+        class="absolute top-4 right-4 text-white text-xl font-bold 
+               transition-colors duration-300 hover:text-red-500">
+    ✕ Close
+</button>
+
+            <img id="modalImage" src="" alt="Zoomed Image" class="w-full rounded">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-6">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p>&copy; 2025 Liberation War Archive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Zoom -->
+    <script>
+        function openModal(src) {
+            document.getElementById('modalImage').src = src;
+            document.getElementById('imageModal').classList.remove('hidden');
+            document.getElementById('imageModal').classList.add('flex');
+        }
+
+        function closeModal() {
+            document.getElementById('imageModal').classList.add('hidden');
+            document.getElementById('imageModal').classList.remove('flex');
+        }
+    </script>
+
+</body>
+</html>
